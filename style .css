@@ -1,0 +1,33 @@
+.movie_head{
+    font-size:20px;
+    padding:10px;
+    border-radius:5px;
+    margin-top:15px;
+    cursor:pointer;
+}
+
+.movie_head i{
+    float:right;
+}
+
+.movie_text{
+    padding:15px;
+}
+
+.movie_text img{
+    width:250px;
+    margin-bottom:10px;
+}
+
+.movie_text h5 span{
+    color:gold;
+}
+#a{
+    font-weight: bold;
+     font-family: Arial, Helvetica, sans-serif;
+     
+}
+#b{
+   font-weight: bold;
+     font-family: Arial, Helvetica, sans-serif; 
+}
